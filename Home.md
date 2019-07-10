@@ -1,4 +1,4 @@
-# Welcome to the Semillitas.Web wiki!
+## Welcome to the Semillitas.Web wiki!
 
 ### Status:
 [Inactive](http://www.ludotecasemillitas.com).
