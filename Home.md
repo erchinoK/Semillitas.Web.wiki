@@ -1,7 +1,7 @@
 ## Welcome to the Semillitas.Web wiki!
 
 ### Status:
-[Inactive](http://www.ludotecasemillitas.com) (out of business).
+Inactive (out of business) ([ludotecasemillitas.com](http://www.ludotecasemillitas.com)).
 
 ### Programming Language:
 C#.
